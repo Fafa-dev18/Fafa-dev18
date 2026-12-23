@@ -1,25 +1,24 @@
-# Luiz Gustavo Garcia da Silva
+# Luiz Gustavo
 
-**Desenvolvedor web full-stack em formação** — Governador Valadares, MG, Brasil.
+**Crio sites e sistemas para empresas.**
 
-Crio sites profissionais para empresas que vendem pelo WhatsApp e Instagram: página rápida, bonita no celular, achável no Google e com botão direto para o cliente chamar. Estudo na formação FullStack do DevClub e construo projetos reais enquanto aprendo.
+Desenvolvedor full-stack em formação no DevClub, de Governador Valadares, MG. Trabalho online para qualquer cidade.
 
-🌐 **Portfólio:** https://portfolio-luiz-gustavo-seven.vercel.app/
+## Veja meu trabalho
 
-## Projetos em destaque
+### [Portfólio](https://portfolio-luiz-gustavo-seven.vercel.app/)
 
-- **[Finanças Pro](https://github.com/Fafa-dev18/Dashboard)** — dashboard financeiro pessoal com Firebase, gráficos, metas, calendário e categorização automática. No ar em https://finance-dashboard-cyan-beta.vercel.app/
-- **[Portfólio](https://github.com/Fafa-dev18/portfolio-luiz-gustavo)** — página premium com projetos e atividade reais do GitHub, foto sincronizada do perfil.
-- **[Conversor de Moedas](https://github.com/Fafa-dev18/Conversor-de-Moedas)** — conversão com cotação real via API e cache.
+Projetos e contato em um lugar só.
 
-## Tecnologias que estudo e uso
+- **[Finanças Pro](https://finance-dashboard-cyan-beta.vercel.app/)** — painel de finanças com transações, gráficos, metas e limites de gasto.
+- **[Conversor de Moedas](https://github.com/Fafa-dev18/Conversor-de-Moedas)** — conversão de moedas com cotação real.
+- **[Código do portfólio](https://github.com/Fafa-dev18/portfolio-luiz-gustavo)** — a página acima, aberta para ver.
 
-- **Front-end:** HTML, CSS, JavaScript, TypeScript, React
-- **Back-end:** Node.js, Express, Prisma, PostgreSQL, MongoDB, Firebase
-- **Ferramentas:** Git e GitHub, VS Code, Linux
+## Tecnologias
+
+JavaScript · TypeScript · React · Node.js · Express · PostgreSQL
 
 ## Contato
 
-- Portfólio: https://portfolio-luiz-gustavo-seven.vercel.app/
-- LinkedIn: https://www.linkedin.com/in/luiz-gustavo-56ba1b380/
-- GitHub: [@Fafa-dev18](https://github.com/Fafa-dev18)
+- Instagram: [@grc.gustav0](https://instagram.com/grc.gustav0)
+- LinkedIn: [Luiz Gustavo](https://www.linkedin.com/in/luiz-gustavo-56ba1b380/)
