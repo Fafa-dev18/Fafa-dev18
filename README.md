@@ -1,56 +1,25 @@
-# Olá, eu sou o Luiz Gustavo! 👋
-### 🚀 Desenvolvedor Full-Stack em transição de carreira | Entusiasta de Tecnologia & Linux
+# Luiz Gustavo Garcia da Silva
 
-Transformando a paixão por tecnologia e o raciocínio analítico em soluções de software eficientes, escaláveis e focadas na experiência do usuário.
+**Desenvolvedor web full-stack em formação** — Governador Valadares, MG, Brasil.
 
-- 🎓 **Formação:** Desenvolvedor Full-Stack em andamento pelo **Devclub**.
-- 🐧 **Cultura Tech:** Entusiasta do ecossistema Linux, open-source e apaixonado por automação e produtividade.
-- 💡 **Momento Atual:** Buscando minha primeira oportunidade no mercado de tecnologia para aplicar minha dedicação, colaborar com o time e evoluir minhas habilidades práticas.
+Crio sites profissionais para empresas que vendem pelo WhatsApp e Instagram: página rápida, bonita no celular, achável no Google e com botão direto para o cliente chamar. Estudo na formação FullStack do DevClub e construo projetos reais enquanto aprendo.
 
----
+🌐 **Portfólio:** https://portfolio-luiz-gustavo-seven.vercel.app/
 
-### 🚀 Projetos em Destaque
-*Aqui estão os principais projetos práticos que venho desenvolvendo para consolidar meu aprendizado:*
+## Projetos em destaque
 
-* **Dashboard Financeira 📊 (Em Desenvolvimento)** - Aplicação robusta focada em finanças pessoais, projetada para gerenciar receitas, despesas e exibir o fluxo de caixa de forma clara e intuitiva. Um grande passo prático no meu desenvolvimento Full-Stack.
-    * *Techs utilizadas/planejadas:* JavaScript (ou React), Node.js, CSS3.
-    * 🔗 [Link para o Repositório](https://github.com/Fafa-dev18/Dashboard)
----
+- **[Finanças Pro](https://github.com/Fafa-dev18/Dashboard)** — dashboard financeiro pessoal com Firebase, gráficos, metas, calendário e categorização automática. No ar em https://finance-dashboard-cyan-beta.vercel.app/
+- **[Portfólio](https://github.com/Fafa-dev18/portfolio-luiz-gustavo)** — página premium com projetos e atividade reais do GitHub, foto sincronizada do perfil.
+- **[Conversor de Moedas](https://github.com/Fafa-dev18/Conversor-de-Moedas)** — conversão com cotação real via API e cache.
 
-### 🛠️ Tecnologias e Ferramentas
+## Tecnologias que estudo e uso
 
-**Tecnologias Base e Ferramentas:**
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
+- **Front-end:** HTML, CSS, JavaScript, TypeScript, React
+- **Back-end:** Node.js, Express, Prisma, PostgreSQL, MongoDB, Firebase
+- **Ferramentas:** Git e GitHub, VS Code, Linux
 
-**Tecnologias que estou aprendendo e evoluindo (Ecossistema Full-Stack):**
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+## Contato
 
-  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white" alt="Sequelize" />
-  <img src="https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=mui&logoColor=white" alt="Material UI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-</p>
-
----
-
-### 📫 Vamos trocar uma ideia? Conecte-se comigo!
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/luiz-gustavo-56ba1b380/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:luizgustavoofc1@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+- Portfólio: https://portfolio-luiz-gustavo-seven.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/luiz-gustavo-56ba1b380/
+- GitHub: [@Fafa-dev18](https://github.com/Fafa-dev18)
