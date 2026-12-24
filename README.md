@@ -6,7 +6,7 @@ Comecei trabalhando em lava jato e depois em transportadora. Hoje estudo desenvo
 
 ## Portfólio
 
-### [luizgustavo-dev.vercel.app](https://luizgustavo-dev.vercel.app)
+### [Portfólio](https://luizgustavo-dev.vercel.app)
 
 Minha apresentação completa: projetos, formação, tecnologias e contato em um lugar só.
 
@@ -33,4 +33,4 @@ JavaScript · TypeScript · React · Node.js · Express · PostgreSQL · MongoDB
 
 - Instagram: [@grc.gustav0](https://instagram.com/grc.gustav0)
 - LinkedIn: [Luiz Gustavo](https://www.linkedin.com/in/luiz-gustavo-56ba1b380/)
-- Portfólio: [luizgustavo-dev.vercel.app](https://luizgustavo-dev.vercel.app)
+- [Portfólio](https://luizgustavo-dev.vercel.app)
