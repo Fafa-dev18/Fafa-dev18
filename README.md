@@ -33,4 +33,4 @@ JavaScript · TypeScript · React · Node.js · Express · PostgreSQL · MongoDB
 
 - Instagram: [@grc.gustav0](https://instagram.com/grc.gustav0)
 - LinkedIn: [Luiz Gustavo](https://www.linkedin.com/in/luiz-gustavo-56ba1b380/)
-- [Portfólio](https://luizgustavo-dev.vercel.app)
+- Portfólio: [Portfólio](https://luizgustavo-dev.vercel.app)
